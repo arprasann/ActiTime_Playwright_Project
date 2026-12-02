@@ -46,6 +46,7 @@ class LoginPage:
         except:
             print("Login button is failed..")
 
+#This method purpose verify title based on the screen
     def verify_title(self,page:Page,eTitle):
         aTitle = page.title()
         try:
