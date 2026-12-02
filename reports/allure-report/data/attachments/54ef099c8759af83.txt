@@ -1,0 +1,8 @@
+[OK] Starting browser: chromium
+[OK] Headless mode: True (headed=False)
+[INFO] Navigating to: http://localhost/login.do
+[TRACE] Tracing enabled - capturing screenshots and actions
+Sucessfully Download Report Test cases Executed...
+[RESULT] Test 'test_verify_download_report_page' result: [PASS]
+[SAVE] Trace saved: reports/traces/test_verify_download_report_page_trace.zip
+[CLEANUP] Closing browser context and stopping Playwright...

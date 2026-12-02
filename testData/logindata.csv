@@ -1,0 +1,8 @@
+testName,username,password,expected
+Valid login,admin,manager,success
+Invalid login1,prasanna11111,abcxyx,failure
+Invalid login2,stuppppp,manager,failure
+Invalid login3,,manager,failure
+Invalid login4,admin,,failure
+Invalid login5,,,failure
+Invalid login6,abc123!@,aaaaaaaaaaaaaaaaaaaaaaa,failure

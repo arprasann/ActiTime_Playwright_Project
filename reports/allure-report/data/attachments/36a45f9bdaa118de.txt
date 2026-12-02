@@ -1,0 +1,10 @@
+[OK] Starting browser: chromium
+[OK] Headless mode: True (headed=False)
+[INFO] Navigating to: http://localhost/login.do
+[TRACE] Tracing enabled - capturing screenshots and actions
+[DIALOG] Popup appeared: Do you want to cancel the process of adding new user and discard already entered data? - Type: confirm
+[DIALOG] Dialog Accepted
+Sucessfully Download Report Test cases Executed...
+[RESULT] Test 'test_verify_cancel_new_user_page' result: [PASS]
+[SAVE] Trace saved: reports/traces/test_verify_cancel_new_user_page_trace.zip
+[CLEANUP] Closing browser context and stopping Playwright...
