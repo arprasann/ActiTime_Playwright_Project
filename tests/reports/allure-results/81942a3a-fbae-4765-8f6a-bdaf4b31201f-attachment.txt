@@ -1,0 +1,4 @@
+Update response for booking id 5995 {'firstname': 'Jim3', 'lastname': 'Brown2', 'totalprice': 4000, 'depositpaid': True, 'bookingdates': {'checkin': '2026-12-05', 'checkout': '2026-12-08'}, 'additionalneeds': 'Breakfast'}
+Update Put http method executed succssfully....
+
+

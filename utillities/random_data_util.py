@@ -2,7 +2,6 @@ from faker import Faker
 import random
 import string
 
-
 class RandomDataUtil:
     def __init__(self):
         self.faker = Faker()
@@ -34,6 +33,9 @@ class RandomDataUtil:
     def get_random_state(self) -> str:
         return self.faker.state()
 
+    def get_random_boolean(self) -> bool:
+        return self.faker.boolean()
+
     def get_random_city(self) -> str:
         return self.faker.city()
 
@@ -49,6 +51,10 @@ class RandomDataUtil:
 
     def get_random_numeric(self, length: int) -> str:
         return ''.join(random.choice(string.digits) for _ in range(length))
+
+
+    def get_random_number(self) -> int:
+        return  random.randint(100,4000)
 
     def get_random_uuid(self) -> str:
         return str(self.faker.uuid4())

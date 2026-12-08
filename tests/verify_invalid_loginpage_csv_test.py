@@ -16,11 +16,11 @@ import pytest
 
 csv_data = read_csv_data("testData/logindata.csv")
 
-invalid_data = [csv_data[2]]
+invalid_data = [csv_data[1:]]
 
 @pytest.mark.sanity
 @pytest.mark.datadriven
-@pytest.mark.parametrize("testName,username,password,expected", invalid_data)
+@pytest.mark.parametrize("testName,username,password,expected", csv_data)
 def test_verify_valid_login_page(page:Page,testName,username,password,expected):
     loginPage = LoginPage(page)
     invalidLogPage = Invalid_LoginPage(page)

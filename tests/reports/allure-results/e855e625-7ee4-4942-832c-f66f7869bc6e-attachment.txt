@@ -1,0 +1,4 @@
+Booking details fetched by ID 5995 {'firstname': 'Jim2', 'lastname': 'Brown2', 'totalprice': 2000, 'depositpaid': True, 'bookingdates': {'checkin': '2025-07-01', 'checkout': '2025-07-05'}, 'additionalneeds': 'super bowls'}
+Get http method executed succssfully....
+
+

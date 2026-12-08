@@ -1,0 +1,1 @@
+Response body====> {'bookingid': 5957, 'booking': {'firstname': 'Jim2', 'lastname': 'Brown2', 'totalprice': 2000, 'depositpaid': True, 'bookingdates': {'checkin': '2025-07-01', 'checkout': '2025-07-05'}, 'additionalneeds': 'super bowls'}}

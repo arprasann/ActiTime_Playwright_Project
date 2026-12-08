@@ -1,8 +1,0 @@
-[OK] Starting browser: chromium
-[OK] Headless mode: True (headed=False)
-[INFO] Navigating to: http://localhost/login.do
-[TRACE] Tracing enabled - capturing screenshots and actions
-Sucessfully Filter task by name Test cases Executed...
-[RESULT] Test 'test_verify_filter_taskBy_Name_page' result: [PASS]
-[SAVE] Trace saved: reports/traces/test_verify_filter_taskBy_Name_page_trace.zip
-[CLEANUP] Closing browser context and stopping Playwright...
